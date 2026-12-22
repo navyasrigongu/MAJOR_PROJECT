@@ -1,0 +1,6 @@
+{
+  "name": "Kaam Saathi – Find Work by Talking",
+  "description": "Voice-first AI job matching for the informal sector using multilingual semantic matching in English, Hindi, and Telugu.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
